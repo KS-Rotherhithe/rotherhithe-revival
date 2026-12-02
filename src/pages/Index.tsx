@@ -236,7 +236,7 @@ export default function Index() {
             <ScrollReveal delay={300}>
               <SubpageCard
                 title="Support St Mary's"
-                synopsis="Help us maintain this Grade I listed church for future generations through donations and volunteering."
+                synopsis="Help us maintain this Grade II* listed church for future generations through donations and volunteering."
                 imageSrc={supportImg}
                 href="/support-us"
               />

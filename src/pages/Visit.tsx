@@ -12,15 +12,22 @@ export default function Visit() {
     <Layout>
       <PageHero
         title="Visit"
-        subtitle="Plan your visit to St Mary's — a Grade I listed church on the banks of the Thames."
+        subtitle="Plan your visit to St Mary's — a Grade II* listed church on the banks of the Thames."
         imageSrc={visitHeroImg}
       />
 
       <section className="py-16 md:py-24">
         <div className="container max-w-3xl">
           <ScrollReveal>
+            <p className="text-lg text-muted-foreground leading-relaxed mb-6">
+              Visitors are welcome at St Mary's. Whether you are here to worship, explore our remarkable history, or simply enjoy a moment of quiet reflection by the Thames, you are most welcome.
+            </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-              St Mary's is open for visitors throughout the week. Whether you are here to worship, explore our remarkable history, or simply enjoy a moment of quiet reflection by the Thames, you are most welcome.
+              We might limit access to the nave outside of the service times, so it would be a good idea to{" "}
+              <a href="mailto:hello@stmaryrotherhithe.com" className="text-accent hover:underline">
+                email us
+              </a>{" "}
+              in advance about your planned visit.
             </p>
           </ScrollReveal>
         </div>

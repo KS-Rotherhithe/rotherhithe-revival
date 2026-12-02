@@ -16,7 +16,7 @@ export default function SupportUs() {
         <div className="container max-w-3xl">
           <ScrollReveal>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-              St Mary's has served Rotherhithe for over 1,000 years. Your generosity helps us keep the church doors open, maintain our Grade I listed building, and continue serving the community.
+              St Mary's has served Rotherhithe for over 1,000 years. Your generosity helps us keep the church doors open, maintain our Grade II* listed building, and continue serving the community.
             </p>
           </ScrollReveal>
         </div>
