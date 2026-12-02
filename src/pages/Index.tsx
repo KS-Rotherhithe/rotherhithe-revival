@@ -8,6 +8,7 @@ import homeJoinusImg from "@/assets/home-joinus.png";
 import worshipTileImg from "@/assets/worship-hero.jpeg";
 import supportImg from "@/assets/support-choir.webp";
 import communityHeroImg from "@/assets/community-hero.webp";
+import christmasServicesImg from "@/assets/christmas-services.jpg";
 
 const HISTORY_IMG = "https://stmaryrotherhithe.com/wp-content/uploads/2005/05/shipping-in-the-pool-of-london.webp";
 
@@ -64,7 +65,7 @@ export default function Index() {
       <section className="py-16 md:py-24 bg-secondary">
         <div className="container">
           <ScrollReveal>
-            <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="grid md:grid-cols-2 gap-12 items-start">
               <div>
                 <h2 className="font-serif text-3xl md:text-4xl font-semibold text-foreground mb-2">
                   Join Us This Sunday
@@ -77,26 +78,31 @@ export default function Index() {
                   <table className="w-full text-sm">
                     <thead>
                       <tr className="border-b border-border">
-                        <th className="text-left py-3 pr-4 font-semibold">Service</th>
                         <th className="text-left py-3 pr-4 font-semibold">Day</th>
-                        <th className="text-left py-3 font-semibold">Time</th>
+                        <th className="text-left py-3 pr-4 font-semibold">Time</th>
+                        <th className="text-left py-3 font-semibold">Service</th>
                       </tr>
                     </thead>
                     <tbody className="text-muted-foreground">
                       <tr className="border-b border-border/50">
-                        <td className="py-3 pr-4">Parish Eucharist</td>
                         <td className="py-3 pr-4">Sunday</td>
-                        <td className="py-3">10:00am</td>
+                        <td className="py-3 pr-4">10:00am</td>
+                        <td className="py-3">Parish Eucharist</td>
                       </tr>
                       <tr className="border-b border-border/50">
-                        <td className="py-3 pr-4">Evening Prayer</td>
                         <td className="py-3 pr-4">Sunday</td>
-                        <td className="py-3">6:00pm</td>
+                        <td className="py-3 pr-4">6:00pm</td>
+                        <td className="py-3">Evensong</td>
+                      </tr>
+                      <tr className="border-b border-border/50">
+                        <td className="py-3 pr-4">Tuesday &amp; Thursday</td>
+                        <td className="py-3 pr-4">12:00 noon</td>
+                        <td className="py-3">Eucharist</td>
                       </tr>
                       <tr>
-                        <td className="py-3 pr-4">Eucharist</td>
-                        <td className="py-3 pr-4">Tuesday</td>
-                        <td className="py-3">12:00 noon</td>
+                        <td className="py-3 pr-4">Friday &amp; Saturday</td>
+                        <td className="py-3 pr-4">10:00am</td>
+                        <td className="py-3">Eucharist</td>
                       </tr>
                     </tbody>
                   </table>
@@ -104,11 +110,64 @@ export default function Index() {
                 <p className="text-sm text-muted-foreground mt-4 italic">
                   Benediction is usually on festivals and the first Sunday of the month.
                 </p>
+                <a
+                  href="https://www.achurchnearyou.com/church/778/service-and-events/calendar/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-accent text-accent-foreground px-6 py-3 rounded-md font-medium text-sm hover:opacity-90 active:scale-[0.97] transition-all mt-6"
+                >
+                  Events calendar
+                </a>
               </div>
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <img
                   src={homeJoinusImg}
                   alt="Interior of St Mary's Church"
+                  className="w-full h-full object-cover aspect-[4/3]"
+                />
+              </div>
+            </div>
+            <div className="grid md:grid-cols-2 gap-12 items-start mt-16">
+              <div>
+                <h3 className="font-serif text-xl font-semibold text-foreground mb-4">Christmas Services</h3>
+                <div className="overflow-x-auto">
+                  <table className="w-full text-sm">
+                    <thead>
+                      <tr className="border-b border-border">
+                        <th className="text-left py-3 pr-4 font-semibold">Day</th>
+                        <th className="text-left py-3 pr-4 font-semibold">Time</th>
+                        <th className="text-left py-3 font-semibold">Service</th>
+                      </tr>
+                    </thead>
+                    <tbody className="text-muted-foreground">
+                      <tr className="border-b border-border/50">
+                        <td className="py-3 pr-4">20 Dec</td>
+                        <td className="py-3 pr-4">6:00pm</td>
+                        <td className="py-3">Nine Lessons service with Carols</td>
+                      </tr>
+                      <tr className="border-b border-border/50">
+                        <td className="py-3 pr-4">24 Dec</td>
+                        <td className="py-3 pr-4">6:00pm</td>
+                        <td className="py-3">Christingle service</td>
+                      </tr>
+                      <tr className="border-b border-border/50">
+                        <td className="py-3 pr-4">24 Dec</td>
+                        <td className="py-3 pr-4">11:30pm</td>
+                        <td className="py-3">Midnight Mass</td>
+                      </tr>
+                      <tr>
+                        <td className="py-3 pr-4">25 Dec</td>
+                        <td className="py-3 pr-4">10:00am</td>
+                        <td className="py-3">Sung Mass with Carols</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+              <div className="rounded-lg overflow-hidden shadow-lg">
+                <img
+                  src={christmasServicesImg}
+                  alt="Statue of Mary and the Christ child decorated for Christmas"
                   className="w-full h-full object-cover aspect-[4/3]"
                 />
               </div>

@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -21,7 +21,6 @@ import SeafarersMaritimeHeritage from "./pages/SeafarersMaritimeHeritage";
 import Community from "./pages/Community";
 import Safeguarding from "./pages/Safeguarding";
 import CommunityLinks from "./pages/CommunityLinks";
-import PewSheets from "./pages/PewSheets";
 import NotFound from "./pages/NotFound";
 import { Analytics } from "./components/Analytics";
 
@@ -49,7 +48,7 @@ const App = () => (
           <Route path="/history/seafarers-maritime-heritage" element={<SeafarersMaritimeHeritage />} />
           
           <Route path="/community" element={<Community />} />
-          <Route path="/community/pew-sheets" element={<PewSheets />} />
+          <Route path="/community/pew-sheets" element={<Navigate to="/community" replace />} />
           <Route path="/community/safeguarding" element={<Safeguarding />} />
           <Route path="/community/community-links" element={<CommunityLinks />} />
           <Route path="/support-us" element={<SupportUs />} />

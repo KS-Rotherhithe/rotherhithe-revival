@@ -4,6 +4,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 import SubpageCard from "@/components/SubpageCard";
 import WeeklyContentSection from "@/components/WeeklyContentSection";
 import communityHeroImg from "@/assets/community-hero.webp";
+import { FACEBOOK_PAGE_URL } from "@/lib/social";
 
 export default function Community() {
   return (
@@ -17,7 +18,7 @@ export default function Community() {
       <section className="py-16 md:py-24">
         <div className="container max-w-4xl">
           <ScrollReveal>
-            <WeeklyContentSection id="weekly-update" showIntro={false} />
+            <WeeklyContentSection id="weekly-update" showIntro={false} showArchiveLink />
           </ScrollReveal>
         </div>
       </section>
@@ -30,9 +31,7 @@ export default function Community() {
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6">
               Follow us on{" "}
-              <a href="https://facebook.com/StMaryRotherhithe" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Facebook</a>
-              {" "}and{" "}
-              <a href="https://www.instagram.com/stmaryrotherhithe/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Instagram</a>.
+              <a href={FACEBOOK_PAGE_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">Facebook</a>.
             </p>
             <p className="text-muted-foreground leading-relaxed italic">
               All proceeds from events support the daily running costs of St Mary's and the Restoration Fund.
@@ -48,16 +47,8 @@ export default function Community() {
               Explore
             </h2>
           </ScrollReveal>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             <ScrollReveal delay={0}>
-              <SubpageCard
-                title="Pew Sheets"
-                synopsis="View and download this week's pew sheet — updated every Saturday."
-                imageSrc={communityHeroImg}
-                href="/community/pew-sheets"
-              />
-            </ScrollReveal>
-            <ScrollReveal delay={100}>
               <SubpageCard
                 title="Safeguarding"
                 synopsis="Our commitment to safeguarding children, young people, and vulnerable adults."

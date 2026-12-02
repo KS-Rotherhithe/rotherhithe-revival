@@ -103,8 +103,9 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               <h4 className="font-serif text-base font-semibold mb-3">Services</h4>
               <p className="text-sm opacity-80 leading-relaxed">
                 Parish Eucharist — Sundays at 10:00am<br />
-                Evening Prayer — Sundays at 6:00pm<br />
-                Eucharist — Tuesdays at 12:00 noon
+                Evensong — Sundays at 6:00pm<br />
+                Eucharist — Tuesdays &amp; Thursdays at 12:00 noon<br />
+                Eucharist — Fridays &amp; Saturdays at 10:00am
               </p>
             </div>
             <div>
